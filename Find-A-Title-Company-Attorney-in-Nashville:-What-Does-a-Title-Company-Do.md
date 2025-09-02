@@ -7,11 +7,13 @@ The primary responsibility of a title company is to facilitate the legal transfe
 
 A [Nashville Title Company](https://vanderpoollaw.com/locations/nashville-tn/title-company) is a middleman. They hold funds in an escrow account until the transaction is completed. They ensure all payments and documents are accurate. They also close out the final transaction. They obtain all the documents signed and recorded.
 
+
 **The Role of a Title Company Attorney**
 
 A [Title Company Attorney](https://vanderpoollaw.com/title-services.html) is not the same as any old real estate attorney. A title company protects its business. An attorney protects you, their client. When a title company employs an attorney, it's a wonderful added value. The attorney can provide you with legal counsel. They can explain the contract to you. They can interpret any issues that arise during the title search.
 
 In Nashville, a title company lawyer can do a lot of things. They can correct flaws in the title. For instance, they could locate an error in public records or an obsolete lien. They can get rid of it. They are there to ensure the closing is smooth. They can assist with difficult legal matters that cannot be addressed by a normal title agent.
+
 
 **Why This Matters for Your Deal?**
 
